@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intelligence Guessing Game</title>
+    <style>
+      /* Modern, minimal styling */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f7f6;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+      .game-container {
+        background-color: #ffffff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        width: 350px;
+      }
+      h1 {
+        color: #2c3e50;
+        margin-bottom: 5px;
+        font-size: 24px;
+      }
+      .subtitle {
+        color: #7f8c8d;
+        font-size: 14px;
+        margin-bottom: 25px;
+      }
+      input[type="number"] {
+        width: 80px;
+        padding: 10px;
+        font-size: 18px;
+        border: 2px solid #bdc3c7;
+        border-radius: 6px;
+        text-align: center;
+        margin-right: 10px;
+      }
+      button {
+        padding: 12px 20px;
+        font-size: 16px;
+        background-color: #3498db;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      button:hover {
+        background-color: #2980b9;
+      }
+      .message {
+        margin-top: 20px;
+        font-weight: 600;
+        font-size: 16px;
+        min-height: 24px;
+      }
+      .attempts {
+        color: #e74c3c;
+        margin-top: 15px;
+        font-size: 14px;
+      }
+      .reset-btn {
+        background-color: #2ecc71;
+        margin-top: 15px;
+        display: none;
+        width: 100%;
+      }
+      .reset-btn:hover {
+        background-color: #27ae60;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>Data Meets Intelligence</h1>
+      <div class="subtitle">Guess the secret number between 1 and 50</div>
+
+      <div id="game-controls">
+        <input type="number" id="userGuess" min="1" max="50" placeholder="00" />
+        <button onclick="checkGuess()">Guess</button>
+      </div>
+
+      <div class="message" id="feedbackMsg"></div>
+      <div class="attempts" id="attemptsMsg">Attempts remaining: 5</div>
+
+      <button class="reset-btn" id="resetBtn" onclick="initGame()">
+        Play Again
+      </button>
+    </div>
+
+    <script src="/task1//game_logic.js"></script>
+  </body>
+</html>
