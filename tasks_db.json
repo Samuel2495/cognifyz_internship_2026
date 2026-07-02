@@ -1,0 +1,12 @@
+{
+    "counter": 2,
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Start the internship tasks",
+            "category": "PROJECT",
+            "status": "COMPLETED",
+            "created_at": "2026-07-02 20:28"
+        }
+    ]
+}
